@@ -331,7 +331,4 @@ footer a {
     .hero h1 {
         font-size: 1.75rem;
     }
-    
-p + .btn {
-    margin-top: 1.5rem;
 }
